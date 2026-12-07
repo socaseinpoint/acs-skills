@@ -1,0 +1,8 @@
+{
+  "name": "acs-workplace",
+  "description": "Рабочее место: браузер, стенды, панель, гости.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ACS"
+  }
+}

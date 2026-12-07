@@ -1,0 +1,41 @@
+{
+  "name": "acs-skills",
+  "owner": {
+    "name": "ACS"
+  },
+  "metadata": {
+    "description": "Скиллы stream по темам. Единственный дом скиллов: правка через PR, хаб и машины читают отсюда."
+  },
+  "plugins": [
+    {
+      "name": "acs-core",
+      "source": "./plugins/acs-core",
+      "description": "Ядро правил stream: главное правило SC, план и «да», чат, как вести задачу, проблемы.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "acs-flow",
+      "source": "./plugins/acs-flow",
+      "description": "Как сдавать и хранить работу: проверка, карточки и память, релизы.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "acs-lead",
+      "source": "./plugins/acs-lead",
+      "description": "Скилл ведущего проекта.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "acs-workplace",
+      "source": "./plugins/acs-workplace",
+      "description": "Рабочее место: браузер, стенды, панель, гости.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "acs-writing",
+      "source": "./plugins/acs-writing",
+      "description": "Простой технический русский.",
+      "version": "1.0.0"
+    }
+  ]
+}
